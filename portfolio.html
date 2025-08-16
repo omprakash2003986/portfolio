@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omprakash Kurulekar - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    @keyframes float {
+      0% { transform: translateY(0);}
+      50% { transform: translateY(-16px);}
+      100% { transform: translateY(0);}
+    }
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes fadeInLeft {
+      0% { opacity: 0; transform: translateX(-40px);}
+      100% { opacity: 1; transform: translateX(0);}
+    }
+    .animate-fadeInLeft {
+      animation: fadeInLeft 1s cubic-bezier(0.4,0,0.2,1) both;
+    }
+    @keyframes fadeInRight {
+      0% { opacity: 0; transform: translateX(40px);}
+      100% { opacity: 1; transform: translateX(0);}
+    }
+    .animate-fadeInRight {
+      animation: fadeInRight 1s cubic-bezier(0.4,0,0.2,1) both;
+    }
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px);}
+      100% { opacity: 1; transform: translateY(0);}
+    }
+    .animate-fadeInUp {
+      animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) both;
+    }
+  </style>
+</head>
+<body class="bg-white font-sans transition-colors duration-300" id="body">
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-10 py-5 shadow-sm sticky top-0 bg-white z-50">
+    <div class="text-2xl font-bold text-purple-600">Omprakash</div>
+    <nav class="space-x-6 text-gray-700 font-medium flex items-center">
+      <a href="#home" class="hover:text-purple-600">Home</a>
+      <a href="#about" class="hover:text-purple-600">About</a>
+      <a href="#process" class="hover:text-purple-600">Process</a>
+      <a href="#portfolio" class="hover:text-purple-600">Portfolio</a>
+      <a href="#blog" class="hover:text-purple-600">Blog</a>
+      <a href="#services" class="hover:text-purple-600">Experience</a>
+      <a href="#contact" class="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="flex flex-col md:flex-row items-center px-10 py-20 min-h-[80vh] bg-gradient-to-br from-purple-100 via-white to-purple-200 relative overflow-hidden">
+    <!-- Animated circles background -->
+    <div class="absolute top-0 left-0 w-72 h-72 bg-purple-300 opacity-30 rounded-full blur-2xl animate-pulse"></div>
+    <div class="absolute bottom-0 right-0 w-60 h-60 bg-purple-400 opacity-20 rounded-full blur-2xl animate-pulse"></div>
+    <div class="flex-1 z-10">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4 animate-fadeInLeft">
+        Hello, I’m<br>
+        <span class="text-purple-600 animate-fadeInUp">Omprakash Jagannath Kurulekar</span>
+      </h1>
+      <p class="text-gray-700 mb-6 text-lg animate-fadeInLeft" style="animation-delay:0.2s;animation-fill-mode:both;">
+        I’m a <span class="font-semibold text-purple-700">Data Analyst</span> & <span class="font-semibold text-purple-700">BI Developer</span><br>
+        I strive to uncover meaningful insights and create impactful dashboards by transforming complex data into clear, actionable stories.
+      </p>
+      <a href="#contact" class="bg-purple-600 text-white px-6 py-3 rounded font-medium shadow-lg hover:bg-purple-700 transition animate-fadeInUp" style="animation-delay:0.4s;animation-fill-mode:both;">
+        Contact Me
+      </a>
+      <a href="https://www.linkedin.com/in/omprakash-kurulekar/" target="_blank" class="bg-purple-600 text-white px-6 py-3 rounded font-medium shadow-lg hover:bg-purple-700 transition animate-fadeInUp ml-4" style="animation-delay:0.4s;animation-fill-mode:both;">
+        LinkedIn
+      </a>
+      <a href="https://github.com/omprakash2003986" target="_blank" class="bg-purple-600 text-white px-6 py-3 rounded font-medium shadow-lg hover:bg-purple-700 transition animate-fadeInUp ml-4" style="animation-delay:0.4s;animation-fill-mode:both;">
+        GitHub
+      </a>
+      <!-- Social icons animated -->
+      <div class="flex space-x-4 mt-8 animate-fadeInUp" style="animation-delay:0.6s;animation-fill-mode:both;">
+        <a href="https://facebook.com" target="_blank" class="text-purple-600 hover:text-purple-800 text-2xl transition transform hover:-translate-y-1"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank" class="text-purple-600 hover:text-purple-800 text-2xl transition transform hover:-translate-y-1"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="text-purple-600 hover:text-purple-800 text-2xl transition transform hover:-translate-y-1"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com" target="_blank" class="text-purple-600 hover:text-purple-800 text-2xl transition transform hover:-translate-y-1"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="flex-1 mt-10 md:mt-0 flex justify-center z-10">
+      <img src="file:///D:/pd/Photos/My%20photo/My%20birthday/PhotoRoom-20230624_081719.png" alt="Profile" class="rounded-xl shadow-2xl w-80 h-80 object-cover animate-float animate-fadeInRight" style="animation-delay:0.2s;animation-fill-mode:both;" />
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+<section class="flex justify-center gap-6 px-10 pb-20">
+  <div class="bg-purple-100 text-center p-6 rounded-lg w-40">
+    <h2 class="text-2xl font-bold text-purple-700">Fresher</h2>
+    <p class="text-gray-600 text-sm">Experience</p>
+  </div>
+  <div class="bg-purple-100 text-center p-6 rounded-lg w-40 cursor-pointer" id="projectsBtn">
+    <h2 class="text-2xl font-bold text-purple-700">5+</h2>
+    <p class="text-gray-600 text-sm">Projects Completed</p>
+  </div>
+  <div class="bg-purple-100 text-center p-6 rounded-lg w-40 cursor-pointer" id="certBtn">
+    <h2 class="text-2xl font-bold text-purple-700">3+</h2>
+    <p class="text-gray-600 text-sm">Microsoft Certification</p>
+  </div>
+</section>
+
+<!-- Certification Modal -->
+<div id="certModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+  <div class="bg-white rounded-xl shadow-lg p-8 max-w-xl w-full relative animate-fadeInUp">
+    <button id="closeCertModal" class="absolute top-2 right-2 text-gray-500 hover:text-purple-600 text-2xl">&times;</button>
+    <h3 class="text-xl font-bold text-purple-700 mb-4 text-center">My Microsoft Certifications</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="flex flex-col items-center">
+        <img src="file:///C:/Users/PALLAVI/Pictures/Screenshots/Screenshot%20(66).png" alt="AZ-900 Certificate" class="rounded-lg shadow w-full h-40 object-contain border mb-2">
+        <span class="text-sm font-semibold text-purple-700">Azure Fundamentals (AZ-900)</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <img src="file:///C:/Users/PALLAVI/Pictures/Screenshots/Screenshot%20(68).png" alt="AI-900 Certificate" class="rounded-lg shadow w-full h-40 object-contain border mb-2">
+        <span class="text-sm font-semibold text-purple-700">Azure AI Fundamentals (AI-900)</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <img src="file:///C:/Users/PALLAVI/Pictures/Screenshots/Screenshot%20(67).png" alt="PL-900 Certificate" class="rounded-lg shadow w-full h-40 object-contain border mb-2">
+        <span class="text-sm font-semibold text-purple-700">Power Platform Fundamentals (PL-900)</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- About Section -->
+  <section id="about" class="flex flex-col md:flex-row items-center justify-center px-10 py-20 bg-gradient-to-br from-purple-100 via-white to-purple-200">
+    <div class="flex-1 flex justify-center mb-8 md:mb-0 animate-fadeInLeft" style="animation-delay:0.1s;animation-fill-mode:both;">
+      <div class="relative">
+        <img src="file:///D:/pd/Photos/My%20photo/My%20birthday/PhotoRoom-20230624_081719.png" alt="Omprakash Kurulekar" class="rounded-xl shadow-lg w-80 h-80 object-cover" />
+        <div class="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-white shadow-lg rounded-lg flex space-x-4 p-3">
+          <a href="https://facebook.com" target="_blank" class="text-purple-600 hover:text-purple-800">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" class="text-purple-600 hover:text-purple-800">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="text-purple-600 hover:text-purple-800">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com" target="_blank" class="text-purple-600 hover:text-purple-800">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="flex-1 md:pl-12 animate-fadeInRight" style="animation-delay:0.2s;animation-fill-mode:both;">
+      <h2 class="text-3xl font-bold mb-4">I am a Data Analyst & Power BI Developer</h2>
+      <p class="text-gray-600 mb-4">
+        Motivated and certified Data Analyst & BI Developer (Fresher) with hands-on experience in creating 
+        interactive dashboards using Power BI, along with expertise in DAX, Power Query, and data modelling.
+        Certified in Microsoft Azure Fundamentals (AZ-900) and Power Platform Fundamentals (PL-900) with 
+        foundational knowledge in cloud services, automation, and data integration. Proficient in SQL Server, C, C++, 
+        Java, HTML, CSS, JavaScript, and data visualization techniques. Eager to apply analytical thinking and 
+        technical skills to deliver business insights and support data-driven decision-making in a dynamic team 
+        environment. 
+      </p>
+      <p class="text-gray-600 mb-6">
+        With experience in HTML, CSS, JavaScript, Java, Node.js, MongoDB, and Power BI, I help clients transform ideas into working solutions that make an impact.
+      </p>
+      <div class="flex space-x-4">
+        <a href="#portfolio" class="bg-purple-600 text-white px-6 py-3 rounded font-medium hover:bg-purple-700">
+          My Projects
+        </a>
+        <a href="file:///C:/Users/PALLAVI/Desktop/resumes/Omprakash_Data_Analyst_Resume.pdf" download class="border border-gray-300 px-6 py-3 rounded font-medium hover:bg-gray-100">
+          Download CV
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section id="process" class="px-10 py-20 bg-gradient-to-br from-purple-100 via-white to-purple-200">
+    <div class="max-w-6xl mx-auto animate-fadeInUp" style="animation-delay:0.1s;animation-fill-mode:both;">
+      <h2 class="text-3xl font-bold mb-6">Work Process</h2>
+      <p class="text-gray-600 mb-10 max-w-3xl">
+        Driven by data and powered by insights, I transform raw information into stories that drive action. 
+        Every dataset, visualization, and report is crafted with precision — merging analytical depth with visual clarity.
+      </p>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.2s;animation-fill-mode:both;">
+          <div class="text-purple-600 text-3xl mb-4"><i class="far fa-calendar"></i></div>
+          <h3 class="font-bold text-lg mb-2">1. Understand & Collect</h3>
+          <p class="text-gray-600 text-sm">Gather requirements from stakeholders.
+
+           Collect relevant data from multiple sources.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.3s;animation-fill-mode:both;">
+          <div class="text-purple-600 text-3xl mb-4"><i class="fas fa-chart-line"></i></div>
+          <h3 class="font-bold text-lg mb-2">2. Prepare & Clean</h3>
+          <p class="text-gray-600 text-sm">Organize, clean, and validate data for accuracy.
+
+           Transform raw data into analysis-ready format.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.4s;animation-fill-mode:both;">
+          <div class="text-purple-600 text-3xl mb-4"><i class="fas fa-pencil-alt"></i></div>
+          <h3 class="font-bold text-lg mb-2">3. Analyze & Visualize</h3>
+          <p class="text-gray-600 text-sm">Explore data for patterns and insights.
+
+           Create interactive dashboards and reports in Power BI.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.5s;animation-fill-mode:both;">
+          <div class="text-purple-600 text-3xl mb-4"><i class="fas fa-laptop"></i></div>
+          <h3 class="font-bold text-lg mb-2">4. resent & Recommend</h3>
+          <p class="text-gray-600 text-sm">Share findings with clear visual storytelling.
+
+           Provide actionable recommendations for decision-making.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="px-10 py-20 bg-gradient-to-br from-purple-100 via-white to-purple-200">
+    <div class="max-w-6xl mx-auto text-center animate-fadeInUp" style="animation-delay:0.1s;animation-fill-mode:both;">
+      <h2 class="text-3xl font-bold mb-4">Portfolio</h2>
+      <p class="text-gray-600 mb-10 max-w-2xl mx-auto">
+        Here’s a selection of my recent work, showcasing my skills in creating user-centric and visually appealing interfaces.
+      </p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Project Card -->
+        <div class="bg-white shadow rounded-lg overflow-hidden transition hover:shadow-lg hover:-translate-y-2 duration-300 animate-fadeInUp" style="animation-delay:0.2s;animation-fill-mode:both;">
+          <img src="file:///C:/Users/PALLAVI/Pictures/Screenshots/Screenshot%20(14).png" alt="Project" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <span class="text-xs text-gray-500 uppercase">Data Analytics</span>
+            <h3 class="font-bold text-lg mt-2">Financial Performance Analysis of a UK Bank Using Power BI</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              Built an interactive dashboard to analyze revenue, expenses, and profitability trends for a UK bank.
+            </p>
+            <!-- Case Study Button triggers modal -->
+            <button class="mt-4 inline-block border px-4 py-2 text-sm rounded hover:bg-gray-100" id="caseStudyBtn1">
+              Case Study
+            </button>
+          </div>
+        </div>
+
+        <!-- Case Study Modal for Project 1 -->
+        <div id="caseStudyModal1" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+          <div class="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full relative animate-fadeInUp">
+            <button id="closeCaseStudyModal1" class="absolute top-2 right-2 text-gray-500 hover:text-purple-600 text-2xl">&times;</button>
+            <h3 class="text-xl font-bold text-purple-700 mb-4 text-center">Financial Performance Analysis of a UK Bank</h3>
+            <ul class="text-gray-700 space-y-3">
+              <li><strong>Overview:</strong> Built a dashboard to track financial KPIs.</li>
+              <li><strong>Problem:</strong> The bank lacked a unified view of performance across regions.</li>
+              <li><strong>Tools:</strong> SQL, Power BI, DAX, Excel.</li>
+              <li><strong>Insights:</strong> Identified regional trends, improved loan portfolio monitoring.</li>
+              <li><strong>Impact:</strong> Enabled executives to make data-driven financial decisions.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-white shadow rounded-lg overflow-hidden transition hover:shadow-lg hover:-translate-y-2 duration-300 animate-fadeInUp" style="animation-delay:0.3s;animation-fill-mode:both;">
+          <img src="file:///C:/Users/PALLAVI/Pictures/Screenshots/Screenshot%20(15).png" alt="Project" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <span class="text-xs text-gray-500 uppercase">Data Analytics</span>
+            <h3 class="font-bold text-lg mt-2">Healthcare Data Insights: Patient Trends & Analysis</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              Built an analytical dashboard to visualize patient trends, treatments, and healthcare insights.
+            </p>
+            <!-- Case Study Button triggers modal -->
+            <button class="mt-4 inline-block border px-4 py-2 text-sm rounded hover:bg-gray-100" id="caseStudyBtn2">
+              Case Study
+            </button>
+          </div>
+        </div>
+        <!-- Case Study Modal for Project 2 -->
+        <div id="caseStudyModal2" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+          <div class="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full relative animate-fadeInUp">
+            <button id="closeCaseStudyModal2" class="absolute top-2 right-2 text-gray-500 hover:text-purple-600 text-2xl">&times;</button>
+            <h3 class="text-xl font-bold text-purple-700 mb-4 text-center">Healthcare Data Insights: Patient Trends & Analysis</h3>
+            <ul class="text-gray-700 space-y-3">
+              <li><strong>Overview:</strong> Analyzed patient admission & treatment trends.</li>
+              <li><strong>Problem:</strong> Hospitals struggled with real-time monitoring of patient data.</li>
+              <li><strong>Tools:</strong> SQL, Power BI, DAX, Excel.</li>
+              <li><strong>Insights:</strong> Identified regional trends, improved patient care strategies.</li>
+              <li><strong>Impact:</strong> Enabled executives to make data-driven healthcare decisions.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-white shadow rounded-lg overflow-hidden transition hover:shadow-lg hover:-translate-y-2 duration-300 animate-fadeInUp" style="animation-delay:0.4s;animation-fill-mode:both;">
+          <img src="file:///C:/Users/PALLAVI/Pictures/Screenshots/Screenshot%20(38).png" alt="Project" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <span class="text-xs text-gray-500 uppercase">Data Analytics</span>
+            <h3 class="font-bold text-lg mt-2">Global Technology Industry Salary Visualization</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              Built an interactive dashboard to analyze global tech salaries across roles, regions, and experience levels.
+            </p>
+            <!-- Case Study Button triggers modal -->
+            <button class="mt-4 inline-block border px-4 py-2 text-sm rounded hover:bg-gray-100" id="caseStudyBtn3">
+              Case Study
+            </button>
+          </div>
+        </div>
+        <!-- Case Study Modal for Project 3 -->
+        <div id="caseStudyModal3" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+          <div class="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full relative animate-fadeInUp">
+            <button id="closeCaseStudyModal3" class="absolute top-2 right-2 text-gray-500 hover:text-purple-600 text-2xl">&times;</button>
+            <h3 class="text-xl font-bold text-purple-700 mb-4 text-center">Global Technology Industry Salary Visualization</h3>
+            <ul class="text-gray-700 space-y-3">
+              <li><strong>Overview:</strong> Dashboard analyzing global tech salaries by role, region, and experience.</li>
+              <li><strong>Problem:</strong> Lack of visibility into salary trends for tech professionals.</li>
+              <li><strong>Tools:</strong> Power BI, DAX, Data Modeling, Excel.</li>
+              <li><strong>Insights:</strong> Showed salary gaps across roles & regions, highlighted top-paying skills.</li>
+              <li><strong>Impact:</strong> Helped HR & professionals benchmark salaries globally.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-white shadow rounded-lg overflow-hidden transition hover:shadow-lg hover:-translate-y-2 duration-300 animate-fadeInUp" style="animation-delay:0.5s;animation-fill-mode:both;">
+          <img src="file:///C:/Users/PALLAVI/Downloads/Gemini_Generated_Image_deoth3deoth3deot.png" alt="Project" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <span class="text-xs text-gray-500 uppercase">Machine Learning & Model Development</span>
+            <h3 class="font-bold text-lg mt-2">Marathi Font Style Recognition Using Quantized Autoencoder</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              Developed an intelligent system using a Quantized Autoencoder to recognize and classify Marathi font styles.
+            </p>
+            <!-- Case Study Button triggers modal -->
+            <button class="mt-4 inline-block border px-4 py-2 text-sm rounded hover:bg-gray-100" id="caseStudyBtn4">
+              Case Study
+            </button>
+          </div>
+        </div>
+        <!-- Case Study Modal for Project 4 -->
+        <div id="caseStudyModal4" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+          <div class="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full relative animate-fadeInUp">
+            <button id="closeCaseStudyModal4" class="absolute top-2 right-2 text-gray-500 hover:text-purple-600 text-2xl">&times;</button>
+            <h3 class="text-xl font-bold text-purple-700 mb-4 text-center">Marathi Font Style Recognition using Quantized Autoencoder</h3>
+            <ul class="text-gray-700 space-y-3">
+              <li><strong>Overview:</strong> Developed a deep learning model to recognize different Marathi font styles using a Quantized Autoencoder.</li>
+              <li><strong>Problem:</strong> Lack of efficient systems for recognizing diverse Marathi fonts, limiting OCR and digital archiving accuracy.</li>
+              <li><strong>Tools:</strong> Python, TensorFlow, PyTorch, OpenCV.</li>
+              <li><strong>Insights:</strong> Achieved high accuracy in font classification while reducing model size through quantization.</li>
+              <li><strong>Impact:</strong> Improved OCR pipelines, supported digital preservation of Marathi texts, and enabled lightweight AI deployment.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-white shadow rounded-lg overflow-hidden transition hover:shadow-lg hover:-translate-y-2 duration-300 animate-fadeInUp" style="animation-delay:0.6s;animation-fill-mode:both;">
+          <img src="file:///C:/Users/PALLAVI/Downloads/Gemini_Generated_Image_k7qe6kk7qe6kk7qe.png" alt="Project" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <span class="text-xs text-gray-500 uppercase">Desktop Application</span>
+            <h3 class="font-bold text-lg mt-2">BookTrack: Digital Library Manager</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              Developed a desktop-based system for efficient library management and user tracking.
+            </p>
+            <!-- Case Study Button triggers modal -->
+            <button class="mt-4 inline-block border px-4 py-2 text-sm rounded hover:bg-gray-100" id="caseStudyBtn5">
+              Case Study
+            </button>
+          </div>
+        </div>
+
+        <!-- Case Study Modal for Project 5 -->
+        <div id="caseStudyModal5" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+          <div class="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full relative animate-fadeInUp">
+            <button id="closeCaseStudyModal5" class="absolute top-2 right-2 text-gray-500 hover:text-purple-600 text-2xl">&times;</button>
+            <h3 class="text-xl font-bold text-purple-700 mb-4 text-center">BookTrack: Digital Library Manager</h3>
+            <ul class="text-gray-700 space-y-3">
+              <li><strong>Overview:</strong> Developed a desktop-based system to manage books, user registrations, and transactions effectively.</li>
+              <li><strong>Problem:</strong> Manual record-keeping made it difficult to track books, late returns, and user details, leading to inefficiency.</li>
+              <li><strong>Tools:</strong> Java, NetBeans IDE, MySQL.</li>
+              <li><strong>Insights:</strong> Automated book issuance, return tracking, and fine calculation, ensuring smoother library operations.</li>
+              <li><strong>Impact:</strong> Improved efficiency by reducing manual errors, streamlined user management, and enhanced accessibility of library resources.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-white shadow rounded-lg overflow-hidden transition hover:shadow-lg hover:-translate-y-2 duration-300 animate-fadeInUp" style="animation-delay:0.7s;animation-fill-mode:both;">
+          <img src="file:///C:/Users/PALLAVI/Downloads/Gemini_Generated_Image_e5d602e5d602e5d6.png" alt="Project" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <span class="text-xs text-gray-500 uppercase">Web Application</span>
+            <h3 class="font-bold text-lg mt-2">Defensive Dames: Women’s Safety Education Platform</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              Developed a secure web platform to educate and empower women with personal safety resources and interactive modules.
+            </p>
+            <!-- Case Study Button triggers modal -->
+            <button class="mt-4 inline-block border px-4 py-2 text-sm rounded hover:bg-gray-100" id="caseStudyBtn6">
+              Case Study
+            </button>
+          </div>
+        </div>
+
+        <!-- Case Study Modal for Project 6 -->
+        <div id="caseStudyModal6" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+          <div class="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full relative animate-fadeInUp">
+            <button id="closeCaseStudyModal6" class="absolute top-2 right-2 text-gray-500 hover:text-purple-600 text-2xl">&times;</button>
+            <h3 class="text-xl font-bold text-purple-700 mb-4 text-center">Defensive Dames: Women’s Safety Education Platform</h3>
+            <ul class="text-gray-700 space-y-3">
+              <li><strong>Overview:</strong> Developed a secure web application to educate and empower women with personal safety awareness and resources.</li>
+              <li><strong>Problem:</strong> Lack of easily accessible, centralized, and interactive platforms for women to learn about self-defense, emergency measures, and safety tools.</li>
+              <li><strong>Tools:</strong> HTML, CSS, JavaScript, Node.js, MongoDB.</li>
+              <li><strong>Insights:</strong> Designed interactive modules, real-time resource access, and secure data handling to enhance user engagement and trust.</li>
+              <li><strong>Impact:</strong> Provided a digital platform for spreading safety awareness, improved accessibility to educational content, and empowered women with essential knowledge for personal security.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG SECTION START -->
+<section id="blog" class="py-16 bg-gradient-to-br from-purple-100 via-white to-purple-200">
+  <div class="max-w-7xl mx-auto px-4 text-center animate-fadeInUp" style="animation-delay:0.1s;animation-fill-mode:both;">
+    <h2 class="text-4xl font-bold text-gray-900 mb-4">Blog</h2>
+    <p class="text-gray-600 mb-12">
+      Check out my recent blog posts where I share insights on data analysis, BI development, and the latest industry trends.
+    </p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <!-- Blog Card 1 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.2s;animation-fill-mode:both;">
+        <img src="file:///C:/Users/PALLAVI/Downloads/Gemini_Generated_Image_nm1b0fnm1b0fnm1b.png" alt="Blog 1" class="w-full h-48 object-cover">
+        <div class="p-5 text-left">
+          <p class="text-sm text-gray-500 mb-2">22 Oct, 2024 / 12 Comments</p>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Building Impactful Power BI Dashboards
+          </h3>
+        </div>
+      </div>
+      <!-- Blog Card 2 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.3s;animation-fill-mode:both;">
+        <img src="file:///C:/Users/PALLAVI/Downloads/Gemini_Generated_Image_367j5o367j5o367j.png" alt="Blog 2" class="w-full h-48 object-cover">
+        <div class="p-5 text-left">
+          <p class="text-sm text-gray-500 mb-2">15 Sep, 2024 / 8 Comments</p>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Data Cleaning Essentials for Reliable Analysis
+          </h3>
+        </div>
+      </div>
+      <!-- Blog Card 3 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.4s;animation-fill-mode:both;">
+        <img src="file:///C:/Users/PALLAVI/Downloads/Gemini_Generated_Image_trytk3trytk3tryt.png" alt="Blog 3" class="w-full h-48 object-cover">
+        <div class="p-5 text-left">
+          <p class="text-sm text-gray-500 mb-2">02 Aug, 2024 / 14 Comments</p>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Understanding DAX: A Beginner's Guide
+          </h3>
+        </div>
+      </div>
+      <!-- Blog Card 4 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition animate-fadeInUp" style="animation-delay:0.5s;animation-fill-mode:both;">
+        <img src="file:///C:/Users/PALLAVI/Downloads/Gemini_Generated_Image_u33uosu33uosu33u.png" alt="Blog 4" class="w-full h-48 object-cover">
+        <div class="p-5 text-left">
+          <p class="text-sm text-gray-500 mb-2">10 Jul, 2024 / 5 Comments</p>
+          <h3 class="text-lg font-semibold text-gray-900">
+            Top 10 Power BI Tips and Tricks
+          </h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- BLOG SECTION END -->
+   <!-- Experience Section (in Services tab) -->
+<section id="services" class="px-10 py-20 bg-gradient-to-br from-purple-100 via-white to-purple-200">
+  <div class="max-w-6xl mx-auto animate-fadeInUp" style="animation-delay:0.1s;animation-fill-mode:both;">
+    <h2 class="text-3xl font-bold mb-6 text-center">Experience</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Cloud Intern Experience -->
+      <div class="bg-white rounded-xl shadow-lg p-8 animate-fadeInUp" style="animation-delay:0.2s;animation-fill-mode:both;">
+        <h3 class="text-xl font-semibold text-purple-700 mb-2">Cloud Intern | KasNet Technologies</h3>
+        <p class="text-gray-500 mb-2">May – Jun 2022</p>
+        <ul class="list-disc list-inside text-gray-700 space-y-2">
+          <li>Completed a 2-month internship based on Microsoft Azure Fundamentals (AZ-900).</li>
+          <li>Worked on Azure Cloud Services including Virtual Machines, Blob Storage, and App Services.</li>
+          <li>Gained hands-on experience in cloud deployment, networking, and resource management.</li>
+          <li>Earned Microsoft Certified: Azure Fundamentals (AZ-900) certification.</li>
+        </ul>
+      </div>
+      <!-- Power BI Intern Experience -->
+      <div class="bg-white rounded-xl shadow-lg p-8 animate-fadeInUp" style="animation-delay:0.3s;animation-fill-mode:both;">
+        <h3 class="text-xl font-semibold text-purple-700 mb-2">Power BI Intern | KasNet Technologies</h3>
+        <p class="text-gray-500 mb-2">Jul – Aug 2024</p>
+        <ul class="list-disc list-inside text-gray-700 space-y-2">
+          <li>Completed a real-time project-based internship in Microsoft Power BI, earning outstanding remarks.</li>
+          <li>Developed interactive dashboards and reports for data analysis and business intelligence use cases.</li>
+          <li>Applied DAX, Power Query, data modeling, and visualization best practices throughout the internship.</li>
+          <li>Earned Microsoft Certified: Power Platform Fundamentals (PL-900) certification.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-gradient-to-br from-purple-100 via-white to-purple-200">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 bg-white rounded-xl shadow-lg p-8 animate-fadeInUp" style="animation-delay:0.1s;animation-fill-mode:both;">
+      <!-- Left Info -->
+      <div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Let’s Discuss Project Ideas</h2>
+        <p class="text-gray-600 mb-8">
+          I’m available for freelance work! If you have data analysis or BI project ideas — from building dashboards to uncovering insights — let’s discuss how we can turn them into impactful solutions.
+        </p>
+        <!-- Address -->
+        <div class="flex items-start mb-6">
+          <span class="bg-purple-100 p-3 rounded-full text-purple-500 mr-4">
+            📍
+          </span>
+          <div>
+            <p class="text-gray-500 text-sm">Address:</p>
+            <p class="text-gray-900 font-semibold">Pune, Maharashtra</p>
+          </div>
+        </div>
+        <!-- Email -->
+        <div class="flex items-start mb-6">
+          <span class="bg-purple-100 p-3 rounded-full text-purple-500 mr-4">
+            📧
+          </span>
+          <div>
+            <p class="text-gray-500 text-sm">My Email:</p>
+            <p class="text-gray-900 font-semibold">omprakashkurulekar@gmail.com</p>
+          </div>
+        </div>
+        <!-- Phone -->
+        <div class="flex items-start mb-6">
+          <span class="bg-purple-100 p-3 rounded-full text-purple-500 mr-4">
+            📞
+          </span>
+          <div>
+            <p class="text-gray-500 text-sm">Call Me Now:</p>
+            <p class="text-gray-900 font-semibold">+91 90679 10775</p>
+          </div>
+        </div>
+        <!-- Social Icons -->
+        <div class="flex space-x-4 mt-6 text-purple-500 text-xl">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-dribbble"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-behance"></i></a>
+        </div>
+      </div>
+      <!-- Right Form -->
+      <div>
+        <p class="text-gray-600 mb-6">
+          I’m always open to discussing data analysis projects, BI dashboard development, or collaboration opportunities.
+        </p>
+        <form class="space-y-4">
+          <input type="text" placeholder="Name*" class="w-full border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+          <input type="email" placeholder="Email*" class="w-full border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+          <input type="text" placeholder="Location*" class="w-full border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" placeholder="Budget*" class="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+            <input type="text" placeholder="Timeline*" class="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+          </div>
+          <textarea placeholder="Message*" class="w-full border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500" rows="4"></textarea>
+          <button class="w-full bg-purple-600 text-white p-3 rounded-md font-semibold hover:bg-purple-700 transition-all">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+  <footer class="bg-purple-600 text-white py-8">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="text-sm">&copy; 2024 Omprakash Kurulekar. All rights reserved.</p>
+      <div class="flex justify-center space-x-4 mt-4">
+        <a href="https://facebook.com" target="_blank" class="hover:text-purple-300">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="hover:text-purple-300">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="hover:text-purple-300">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com" target="_blank" class="hover:text-purple-300">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  // Certification Modal Logic
+  const certBtn = document.getElementById('certBtn');
+  const certModal = document.getElementById('certModal');
+  const closeCertModal = document.getElementById('closeCertModal');
+
+  certBtn.addEventListener('click', () => {
+    certModal.classList.remove('hidden');
+  });
+
+  closeCertModal.addEventListener('click', () => {
+    certModal.classList.add('hidden');
+  });
+
+  certModal.addEventListener('click', (e) => {
+    if (e.target === certModal) {
+      certModal.classList.add('hidden');
+    }
+  });
+
+  // Scroll to Portfolio Section when clicking Projects Completed
+  const projectsBtn = document.getElementById('projectsBtn');
+  projectsBtn.addEventListener('click', () => {
+    document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // Case Study Modal Logic for Project 1
+  const caseStudyBtn1 = document.getElementById('caseStudyBtn1');
+  const caseStudyModal1 = document.getElementById('caseStudyModal1');
+  const closeCaseStudyModal1 = document.getElementById('closeCaseStudyModal1');
+
+  caseStudyBtn1.addEventListener('click', () => {
+    caseStudyModal1.classList.remove('hidden');
+  });
+
+  closeCaseStudyModal1.addEventListener('click', () => {
+    caseStudyModal1.classList.add('hidden');
+  });
+
+  caseStudyModal1.addEventListener('click', (e) => {
+    if (e.target === caseStudyModal1) {
+      caseStudyModal1.classList.add('hidden');
+    }
+  });
+
+  // Case Study Modal Logic for Project 2
+  const caseStudyBtn2 = document.getElementById('caseStudyBtn2');
+  const caseStudyModal2 = document.getElementById('caseStudyModal2');
+  const closeCaseStudyModal2 = document.getElementById('closeCaseStudyModal2');
+
+  caseStudyBtn2.addEventListener('click', () => {
+    caseStudyModal2.classList.remove('hidden');
+  });
+
+  closeCaseStudyModal2.addEventListener('click', () => {
+    caseStudyModal2.classList.add('hidden');
+  });
+
+  caseStudyModal2.addEventListener('click', (e) => {
+    if (e.target === caseStudyModal2) {
+      caseStudyModal2.classList.add('hidden');
+    }
+  });
+
+  // Case Study Modal Logic for Project 3
+  const caseStudyBtn3 = document.getElementById('caseStudyBtn3');
+  const caseStudyModal3 = document.getElementById('caseStudyModal3');
+  const closeCaseStudyModal3 = document.getElementById('closeCaseStudyModal3');
+
+  caseStudyBtn3.addEventListener('click', () => {
+    caseStudyModal3.classList.remove('hidden');
+  });
+
+  closeCaseStudyModal3.addEventListener('click', () => {
+    caseStudyModal3.classList.add('hidden');
+  });
+
+  caseStudyModal3.addEventListener('click', (e) => {
+    if (e.target === caseStudyModal3) {
+      caseStudyModal3.classList.add('hidden');
+    }
+  });
+
+  // Case Study Modal Logic for Project 4
+  const caseStudyBtn4 = document.getElementById('caseStudyBtn4');
+  const caseStudyModal4 = document.getElementById('caseStudyModal4');
+  const closeCaseStudyModal4 = document.getElementById('closeCaseStudyModal4');
+
+  caseStudyBtn4.addEventListener('click', () => {
+    caseStudyModal4.classList.remove('hidden');
+  });
+
+  closeCaseStudyModal4.addEventListener('click', () => {
+    caseStudyModal4.classList.add('hidden');
+  });
+
+  caseStudyModal4.addEventListener('click', (e) => {
+    if (e.target === caseStudyModal4) {
+      caseStudyModal4.classList.add('hidden');
+    }
+  });
+
+  // Case Study Modal Logic for Project 5
+  const caseStudyBtn5 = document.getElementById('caseStudyBtn5');
+  const caseStudyModal5 = document.getElementById('caseStudyModal5');
+  const closeCaseStudyModal5 = document.getElementById('closeCaseStudyModal5');
+
+  caseStudyBtn5.addEventListener('click', () => {
+    caseStudyModal5.classList.remove('hidden');
+  });
+
+  closeCaseStudyModal5.addEventListener('click', () => {
+    caseStudyModal5.classList.add('hidden');
+  });
+
+  caseStudyModal5.addEventListener('click', (e) => {
+    if (e.target === caseStudyModal5) {
+      caseStudyModal5.classList.add('hidden');
+    }
+  });
+
+  // Case Study Modal Logic for Project 6
+  const caseStudyBtn6 = document.getElementById('caseStudyBtn6');
+  const caseStudyModal6 = document.getElementById('caseStudyModal6');
+  const closeCaseStudyModal6 = document.getElementById('closeCaseStudyModal6');
+
+  caseStudyBtn6.addEventListener('click', () => {
+    caseStudyModal6.classList.remove('hidden');
+  });
+
+  closeCaseStudyModal6.addEventListener('click', () => {
+    caseStudyModal6.classList.add('hidden');
+  });
+
+  caseStudyModal6.addEventListener('click', (e) => {
+    if (e.target === caseStudyModal6) {
+      caseStudyModal6.classList.add('hidden');
+    }
+  });
+</script>
+</body>
+</html>
